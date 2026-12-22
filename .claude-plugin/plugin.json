@@ -1,0 +1,7 @@
+{
+  "name": "video-from-clips",
+  "description": "Turn a folder of phone or camera clips into a finished film, cut to music, through review rounds with Claude.",
+  "version": "0.1.0",
+  "author": { "name": "tomWitkowski" },
+  "license": "MIT"
+}

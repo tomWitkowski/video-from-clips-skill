@@ -1,0 +1,7 @@
+{
+  "name": "video-from-clips",
+  "owner": { "name": "tomWitkowski" },
+  "plugins": [
+    { "name": "video-from-clips", "source": "./", "description": "Turn a folder of clips into a film with Claude." }
+  ]
+}
